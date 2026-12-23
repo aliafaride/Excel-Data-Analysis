@@ -1,19 +1,12 @@
 # Power Query Data Cleaning
 
-This project revisits Project 02 using Power Query instead of Excel formulas to clean and transform contact data.
-
-## Project Objectives
-
-- Clean and standardize contact information.
-- Extract and transform names, phone numbers, addresses, and dates.
-- Create contact identifiers.
-- Perform 11 cleaning tasks on 200 records using Power Query.
+This project revisits Project 02, using Power Query instead of Excel formulas to clean, transform, and prepare the contact dataset.
 
 ## Workbook Structure
 
-- **Project Overview:** Project description, cleaning objectives, and data dictionary.
-- **Dataset:** Original contact data.
-- **Cleaned Dataset:** Final Power Query output.
+- **Project Overview:** Project description and objectives.
+- **Dataset:** Original raw data.
+- **Cleaned Dataset:** Final cleaned and transformed data.
 
 ## Tools Used
 
