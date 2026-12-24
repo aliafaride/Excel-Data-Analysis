@@ -1,6 +1,6 @@
 # Excel Data Analysis Portfolio
 
-A collection of practical Excel projects demonstrating fundamental data analysis skills through formulas, data preparation, validation, transformation, integration, and visualization.
+A collection of practical Excel projects demonstrating data analysis skills through formulas, data preparation, validation, transformation, integration, data modeling, and visualization.
 
 ## Projects
 
@@ -13,6 +13,7 @@ A collection of practical Excel projects demonstrating fundamental data analysis
 | 05 | [Personal Data Validation](./05-Personal-Data-Validation) | Data Validation & Data Quality |
 | 06 | [Power Query Data Cleaning](./06-Power-Query-Data-Cleaning) | Data Cleaning & Transformation with Power Query |
 | 07 | [Northwind Data Integration](./07-Northwind-Data-Integration) | Data Integration & Sales Preparation with Merge Queries |
+| 08 | [Northwind Data Modeling](./08-Northwind-Data-Modeling) | Relational Data Modeling & Sales Analysis with Power Pivot and DAX |
 
 ## Tools & Skills
 
@@ -27,6 +28,10 @@ A collection of practical Excel projects demonstrating fundamental data analysis
 - Power Query
 - Merge Queries
 - M Language
+- Power Pivot
+- Data Modeling & Relationships
+- DAX
+- Hierarchies & Slicers
 
 ## Author
 
